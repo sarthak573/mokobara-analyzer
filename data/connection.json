@@ -1,0 +1,1 @@
+{"total": 400, "engaged": 162, "voicemail": 42, "silent_total": 196, "silent_instant": 176, "silent_monologue": 20, "segments": [{"key": "engaged", "label": "Reached a human", "count": 162, "tone": "success"}, {"key": "silent", "label": "Silent — no response", "count": 196, "tone": "danger"}, {"key": "voicemail", "label": "Voicemail / machine", "count": 42, "tone": "warning"}]}
